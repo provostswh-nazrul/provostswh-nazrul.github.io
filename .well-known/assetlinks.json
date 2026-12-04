@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "bd.ac.buet.halldesk",
+      "sha256_cert_fingerprints": ["B5:83:DA:96:A3:83:18:3F:2D:91:49:40:F3:80:CD:46:88:95:19:18:E2:2E:79:9F:CE:1D:87:3E:C6:0B:33:45"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "bd.ac.buet.halldesk.office",
+      "sha256_cert_fingerprints": ["7A:53:1E:C2:C3:06:D7:54:83:C8:1D:32:58:E1:13:64:21:B4:E4:8B:FD:D9:F8:86:C5:AB:40:E6:E3:D9:17:44"]
+    }
+  }
+]
